@@ -1,2 +1,2 @@
-# a-simple-calculator-with-python-
+#a simple calculator 
 this my one of very new projects or practice 
